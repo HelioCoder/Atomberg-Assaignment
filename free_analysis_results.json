@@ -1,0 +1,188 @@
+{
+  "timestamp": "2025-08-07T00:38:55.469175",
+  "data_source": "COMPLETELY FREE (DuckDuckGo + Reddit + News RSS)",
+  "keywords_analyzed": [
+    "smart fan",
+    "BLDC fan",
+    "energy efficient fan"
+  ],
+  "total_content_pieces": 30,
+  "sov_analysis": {
+    "smart fan": {
+      "composite_sov_percentage": 0.0,
+      "mention_metrics": {
+        "mention_sov_percentage": 0.0,
+        "atomberg_mentions": 0,
+        "competitor_mentions": 0,
+        "total_mentions": 0,
+        "atomberg_content_percentage": 0.0,
+        "atomberg_content": [],
+        "competitor_content": []
+      },
+      "engagement_metrics": {
+        "engagement_sov_percentage": 0.0,
+        "view_sov_percentage": 0.0,
+        "atomberg_engagement": 0,
+        "competitor_engagement": 0,
+        "total_brand_engagement": 0,
+        "atomberg_views": 0,
+        "competitor_views": 0,
+        "total_brand_views": 0
+      },
+      "sentiment_metrics": {
+        "positive_sov_percentage": 0.0,
+        "negative_sov_percentage": 0.0,
+        "atomberg_positive": 0,
+        "atomberg_negative": 0,
+        "atomberg_neutral": 0,
+        "competitor_positive": 0,
+        "competitor_negative": 0,
+        "competitor_neutral": 0,
+        "total_positive": 0,
+        "total_negative": 0,
+        "total_neutral": 0
+      },
+      "total_content_analyzed": 10
+    },
+    "BLDC fan": {
+      "composite_sov_percentage": 60.0,
+      "mention_metrics": {
+        "mention_sov_percentage": 100.0,
+        "atomberg_mentions": 3,
+        "competitor_mentions": 0,
+        "total_mentions": 3,
+        "atomberg_content_percentage": 30.0,
+        "atomberg_content": [
+          {
+            "platform": "Reddit",
+            "title": "Any BLDC fan users? Share your experiences",
+            "snippet": "I am planning to change all my ceiling fans to BLDC fans. I am planning to buy the Atomberg ones. I would like to hear your experiences if you are using one. Also I read that the BLDC fans are very vu...",
+            "link": "https://reddit.com/r/Kerala/comments/1kecrii/any_bldc_fan_users_share_your_experiences/",
+            "query": "BLDC fan",
+            "upvotes": 25,
+            "comments": 72,
+            "sentiment_polarity": 0.2,
+            "sentiment_subjectivity": 0.3,
+            "sentiment_label": "positive",
+            "atomberg_mentions": [
+              "Atomberg",
+              "ATOMBERG",
+              "atomberg"
+            ],
+            "competitor_mentions": [],
+            "has_atomberg": true,
+            "has_competitors": false
+          },
+          {
+            "platform": "Reddit",
+            "title": "Atomberg Bldc scam in the name of Power saving ",
+            "snippet": "Worst product and customer service from \n@atomberg_tech , i bought 2 Bldc fans via \n@amazonI (2019&amp;2031) and both fan's got failed exactly after 3 year's, it starts with Speed fluctuations and eve...",
+            "link": "https://reddit.com/r/Chennai/comments/1ew8zbx/atomberg_bldc_scam_in_the_name_of_power_saving/",
+            "query": "BLDC fan",
+            "upvotes": 60,
+            "comments": 36,
+            "sentiment_polarity": -0.4166666666666667,
+            "sentiment_subjectivity": 0.5166666666666667,
+            "sentiment_label": "negative",
+            "atomberg_mentions": [
+              "Atomberg",
+              "ATOMBERG",
+              "atomberg"
+            ],
+            "competitor_mentions": [],
+            "has_atomberg": true,
+            "has_competitors": false
+          },
+          {
+            "platform": "Reddit",
+            "title": "Anyone using BLDC fans!",
+            "snippet": "I am planning to change all my ceiling fans to BLDC fans. I am planning to buy the Atomberg ones. I would like to hear your experiences if you are using one. Also I read that the BLDC fans are very vu...",
+            "link": "https://reddit.com/r/Coconaad/comments/1kecq90/anyone_using_bldc_fans/",
+            "query": "BLDC fan",
+            "upvotes": 5,
+            "comments": 14,
+            "sentiment_polarity": 0.2,
+            "sentiment_subjectivity": 0.3,
+            "sentiment_label": "positive",
+            "atomberg_mentions": [
+              "Atomberg",
+              "ATOMBERG",
+              "atomberg"
+            ],
+            "competitor_mentions": [],
+            "has_atomberg": true,
+            "has_competitors": false
+          }
+        ],
+        "competitor_content": []
+      },
+      "engagement_metrics": {
+        "engagement_sov_percentage": 0.0,
+        "view_sov_percentage": 0.0,
+        "atomberg_engagement": 0,
+        "competitor_engagement": 0,
+        "total_brand_engagement": 0,
+        "atomberg_views": 0,
+        "competitor_views": 0,
+        "total_brand_views": 0
+      },
+      "sentiment_metrics": {
+        "positive_sov_percentage": 100.0,
+        "negative_sov_percentage": 100.0,
+        "atomberg_positive": 2,
+        "atomberg_negative": 1,
+        "atomberg_neutral": 0,
+        "competitor_positive": 0,
+        "competitor_negative": 0,
+        "competitor_neutral": 0,
+        "total_positive": 2,
+        "total_negative": 1,
+        "total_neutral": 0
+      },
+      "total_content_analyzed": 10
+    },
+    "energy efficient fan": {
+      "composite_sov_percentage": 0.0,
+      "mention_metrics": {
+        "mention_sov_percentage": 0.0,
+        "atomberg_mentions": 0,
+        "competitor_mentions": 0,
+        "total_mentions": 0,
+        "atomberg_content_percentage": 0.0,
+        "atomberg_content": [],
+        "competitor_content": []
+      },
+      "engagement_metrics": {
+        "engagement_sov_percentage": 0.0,
+        "view_sov_percentage": 0.0,
+        "atomberg_engagement": 0,
+        "competitor_engagement": 0,
+        "total_brand_engagement": 0,
+        "atomberg_views": 0,
+        "competitor_views": 0,
+        "total_brand_views": 0
+      },
+      "sentiment_metrics": {
+        "positive_sov_percentage": 0.0,
+        "negative_sov_percentage": 0.0,
+        "atomberg_positive": 0,
+        "atomberg_negative": 0,
+        "atomberg_neutral": 0,
+        "competitor_positive": 0,
+        "competitor_negative": 0,
+        "competitor_neutral": 0,
+        "total_positive": 0,
+        "total_negative": 0,
+        "total_neutral": 0
+      },
+      "total_content_analyzed": 10
+    }
+  },
+  "insights": [
+    "Atomberg's average Share of Voice across all keywords: 20.0%",
+    "Best performing keyword: 'BLDC fan' with 60.0% SoV",
+    "Opportunity keyword: 'smart fan' with 0.0% SoV",
+    "Strong positive sentiment for: BLDC fan",
+    "Low engagement SoV for: smart fan, BLDC fan, energy efficient fan - Consider creating more engaging content"
+  ]
+}
